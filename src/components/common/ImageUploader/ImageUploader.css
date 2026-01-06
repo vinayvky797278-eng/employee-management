@@ -1,0 +1,99 @@
+.image-uploader {
+  display: flex;
+  flex-direction: column;
+}
+
+.image-uploader__label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.image-uploader__required {
+  color: #ef4444;
+}
+
+.image-uploader__dropzone {
+  border: 2px dashed #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.image-uploader__dropzone:hover {
+  border-color: #667eea;
+  background: #f8f9ff;
+}
+
+.image-uploader__dropzone--error {
+  border-color: #ef4444;
+}
+
+.image-uploader__input {
+  display: none;
+}
+
+.image-uploader__trigger {
+  cursor: pointer;
+  display: block;
+}
+
+/* Preview State */
+.image-uploader__preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.image-uploader__preview-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 3px solid #e0e0e0;
+  transition: all 0.3s;
+}
+
+.image-uploader__preview-image:hover {
+  border-color: #667eea;
+}
+
+.image-uploader__change-text {
+  color: #667eea;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Placeholder State */
+.image-uploader__placeholder {
+  padding: 30px 20px;
+}
+
+.image-uploader__placeholder-icon {
+  color: #999;
+}
+
+.image-uploader__placeholder-text {
+  color: #666;
+  font-size: 15px;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+.image-uploader__placeholder-hint {
+  color: #999;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* Error Message */
+.image-uploader__error {
+  color: #ef4444;
+  font-size: 13px;
+  margin-top: 6px;
+}

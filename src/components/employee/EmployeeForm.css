@@ -1,0 +1,94 @@
+/* Page Container */
+.employee-form-page {
+  min-height: 100vh;
+  background: #f5f7fa;
+  padding: 40px 20px;
+}
+
+/* Form Card */
+.employee-form-card {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.employee-form-header {
+  margin-bottom: 35px;
+  padding-bottom: 25px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.employee-form-title {
+  color: #333;
+  font-size: 26px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.employee-form-title-icon {
+  margin-right: 10px;
+}
+
+.employee-form-subtitle {
+  color: #666;
+  font-size: 14px;
+  margin-left: 34px;
+}
+
+/* Form Grid */
+.employee-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.employee-form-full-width {
+  grid-column: 1 / -1;
+}
+
+/* Checkbox Field */
+.employee-form-checkbox-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.employee-form-checkbox {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.employee-form-checkbox-text {
+  font-size: 15px;
+  color: #333;
+  font-weight: 500;
+}
+
+.employee-form-checkbox-hint {
+  font-size: 13px;
+  color: #999;
+  margin-top: 5px;
+  margin-left: 30px;
+}
+
+/* Actions */
+.employee-form-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 2px solid #f0f0f0;
+}
+
+.employee-form-btn {
+  flex: 1;
+  padding: 14px;
+}
