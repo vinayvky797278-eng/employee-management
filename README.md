@@ -139,9 +139,10 @@ src/
 ### Installation
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/vinayvky797278-eng/employee-management.git
 cd employee-management
 npm install
+npm start
 
 Run the Application: 
 npm start
